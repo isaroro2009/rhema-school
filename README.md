@@ -5,9 +5,11 @@ Rediseño de la página del colegio virtual Rhema E-School. **Es una propuesta, 
 ## Archivos
 - `index.html`: textos y secciones
 - `estilos.css`: colores y diseño
-- `app.js`: aldeas, horarios por país, precios y mensaje de WhatsApp
+- `app.js`: reto de programación, horarios por país, edades, videos, precios y mensaje de WhatsApp
+- `planeta.js`: el planeta 3D (hecho con three.js, incluido en `lib/`)
+- `planeta.webp`: imagen de respaldo para equipos sin 3D
 
-No necesita instalar nada: abre `index.html` en el navegador.
+Para verla en tu computador, abre una terminal en esta carpeta, escribe `python3 -m http.server` y entra a http://localhost:8000. Si abres `index.html` con doble clic, el 3D no carga.
 
 ## Publicar con dominio gratis
 En GitHub: **Settings > Pages > Deploy from a branch > main > / (root) > Save**.
