@@ -45,7 +45,7 @@ html:not(.con3d) .pista,html:not(.con3d) #planeta{visibility:hidden}
 .parada{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:90px var(--lado) 40px}
 .parada>div{max-width:450px;pointer-events:auto}
 .portada>div{max-width:620px}
-.portada p{font-size:1.3rem;margin-top:28px;max-width:30em}
+.portada p{font-size:1.3rem;margin-top:28px;max-width:min(26em,42vw)}
 .parada h2{font-size:clamp(2.6rem,5vw,4.6rem)}
 .parada h2+p{font-size:1.35rem;margin:20px 0 24px}
 .parada ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font:600 1.3rem/1.5 var(--titulo);color:#ffd98f}
@@ -184,7 +184,7 @@ footer a{margin-right:20px;display:inline-block;padding:8px 0}
   nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--vino);flex-direction:column;gap:0;padding:8px 24px 20px;font-size:1.25rem}
   nav.abierto{display:flex}
   .portada{align-items:flex-start;padding-top:100px}
-  .portada p{font-size:1.12rem;margin-top:18px}.portada .acciones{margin-top:22px}
+  .portada p{font-size:1.12rem;margin-top:18px;max-width:none}.portada .acciones{margin-top:22px}
   .parada:not(.portada){align-items:flex-end;padding-bottom:0}
   .parada:not(.portada)>div{max-width:none;width:calc(100% + 48px);margin:0 -24px;padding:70px 24px 66px;background:linear-gradient(transparent,var(--fondo) 70px)}
   .parada h2{font-size:2.5rem}.parada h2+p{font-size:1.15rem;margin:10px 0 14px}.parada ul{font-size:1.1rem}
