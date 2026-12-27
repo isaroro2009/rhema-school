@@ -175,7 +175,7 @@ function cuadro(ms) {
   const libre = (1 - zoom) * (Math.sin(t * .22) * .35 + .0);
   rueda.rotation.z = giro + libre - extra * (1 - 0);
   const vista = 2 * 14.2 * Math.tan(Math.PI / 12), medio = vista * camara.aspect / 2;
-  if (chico) { base.position.set(0, mezcla(-1.68, -.95, zoom), 0); base.scale.setScalar(mezcla(Math.min(.62, medio / 2.95), Math.min(1.0, medio / 1.55), zoom)); }
+  if (chico) { base.position.set(0, mezcla(-1.86, -.95, zoom), 0); base.scale.setScalar(mezcla(Math.min(.62, medio / 2.95), Math.min(1.0, medio / 1.55), zoom)); }
   else { base.position.set(mezcla(medio * .46, medio * .47, zoom), mezcla(-.3, -3.75, zoom), 0); base.scale.setScalar(mezcla(Math.min(1.02, medio / 5.6), Math.min(1.72, medio / 3.3), zoom)); }
   // Los objetos brotan del suelo cuando su aldea llega arriba
   for (const h of rueda.children) if (h.userData.a !== undefined) {
