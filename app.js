@@ -13,6 +13,14 @@ function abrirMenu(si) { nav.classList.toggle('abierto', si); menu.setAttribute(
 menu.addEventListener('click', () => abrirMenu(!nav.classList.contains('abierto')));
 nav.addEventListener('click', () => abrirMenu(false));
 
+/* ---------- Dos salones: la misma escena contada por el estudiante o por su familia ---------- */
+const MIRADAS = {
+  estudiante: ['Miro el reloj. Todavía falta.', 'Ya se acabó la clase y yo sigo armando mi proyecto.'],
+  familia: ['—¿Cómo te fue hoy? —Bien. Y no cuenta nada más.', 'Llega a la mesa contando lo que inventó.']
+};
+function mirar(m) { [$('#frase-a').textContent, $('#frase-b').textContent] = MIRADAS[m]; $$('.miradas button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mirada === m)); }
+$('.miradas').addEventListener('click', e => e.target.dataset.mirada && mirar(e.target.dataset.mirada)); mirar('estudiante');
+
 /* ---------- Reto: programa el robot ---------- */
 // dir: 0 derecha, 1 abajo, 2 izquierda, 3 arriba
 const NIVELES = [

@@ -24,6 +24,7 @@
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
   <nav id="nav" aria-label="Principal">
     <a href="#tecnologia">Aldeas</a>
+    <a href="#salones">Dos salones</a>
     <a href="#reto">Prueba un reto</a>
     <a href="#dia">Un día de clase</a>
     <a href="#familias">Familias</a>
@@ -82,6 +83,19 @@
       <p>Significa hablar con valentía: expresar lo que sabes y ponerlo en práctica. Por eso aquí nadie se queda callado al fondo del salón. En cada sala hay máximo 12 personas, y una de ellas eres tú.</p>
     </div>
   </div>
+</section>
+
+<section class="salones" id="salones">
+  <div class="salones-cabeza">
+    <h2>Una misma estudiante, dos salones</h2>
+    <div class="miradas" role="group" aria-label="Quién mira"><button type="button" data-mirada="estudiante" aria-pressed="true">Soy estudiante</button><button type="button" data-mirada="familia" aria-pressed="false">Soy mamá o papá</button></div>
+  </div>
+  <div class="comparar">
+    <img src="salon.webp" alt="A la izquierda, una estudiante aburrida en un salón tradicional. A la derecha, la misma estudiante saluda desde un salón lleno de color dentro de una computadora." width="1360" height="738">
+    <canvas id="salon" aria-hidden="true"></canvas>
+    <div class="linea-corte"><button type="button" id="manija" role="slider" aria-label="Pasar de un salón al otro" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M13 3 4 12l9 9M27 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+  <div class="frases" aria-live="polite"><p><b>En el salón de siempre</b><span id="frase-a"></span></p><p><b>En Rhema</b><span id="frase-b"></span></p></div>
 </section>
 
 <section class="reto" id="reto">
@@ -209,5 +223,6 @@
 </footer>
 <script src="app.js"></script>
 <script type="module" src="planeta.js"></script>
+<script type="module" src="salon.js"></script>
 </body>
 </html>

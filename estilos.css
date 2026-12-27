@@ -64,6 +64,25 @@ html:not(.con3d) .pista,html:not(.con3d) #planeta{visibility:hidden}
 .gigante{font:400 clamp(7rem,21vw,19rem)/.8 "Times New Roman",Georgia,serif;color:var(--coral);letter-spacing:-.04em}
 .palabra p:last-child{margin-top:22px;font-size:1.2rem}
 
+/* Dos salones */
+.salones{background:var(--crema);position:relative;z-index:2}
+.salones-cabeza{padding:20px var(--lado) 44px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
+.salones h2{max-width:11em}
+.miradas{display:flex;background:#fff;border-radius:12px;padding:4px}
+.miradas button{border:0;background:none;min-height:46px;padding:0 18px;border-radius:9px;font-weight:650}
+.miradas [aria-pressed=true]{background:var(--vino);color:#fff}
+.comparar{--corte:34%;position:relative;height:min(82vh,760px);overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;background:#69bdf2}
+.comparar canvas,.comparar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lista img{display:none}.comparar:not(.lista) .linea-corte{display:none}
+.linea-corte{position:absolute;top:0;bottom:0;left:var(--corte);width:6px;margin-left:-3px;background:#fff}
+#manija{position:absolute;top:86%;left:50%;width:76px;height:76px;margin:-38px;border:0;border-radius:50%;background:#fff;color:var(--vino);display:grid;place-items:center;cursor:ew-resize;box-shadow:0 6px 0 #0003;touch-action:none}
+#manija svg{width:38px}
+.frases{display:grid;grid-template-columns:1fr 1fr}
+.frases p{max-width:none;padding:38px 40px 52px var(--lado);background:#a9aba2;font:700 clamp(1.35rem,2.4vw,2.1rem)/1.15 var(--titulo);min-height:190px}
+.frases p+p{padding:38px var(--lado) 52px 40px;background:var(--oro)}
+.frases b{display:block;font:650 1rem Figtree,sans-serif;margin-bottom:12px}
+.frases span{display:block;max-width:20em;text-wrap:balance}
+
 /* Reto de programación */
 .reto{background:#10304f;color:#fff}
 .reto .ancho{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
@@ -178,6 +197,7 @@ footer .ancho{padding-block:44px;display:flex;flex-wrap:wrap;gap:16px 40px;align
 footer a{margin-right:20px;display:inline-block;padding:8px 0}
 .legal{width:100%;max-width:none;font-size:.92rem;opacity:.85}
 
+@media(max-width:1000px) and (min-width:821px){nav{gap:16px;font-size:.95rem}}
 @media(max-width:820px){
   .ancho{padding-block:84px}
   .menu{display:block}.barra{gap:12px}
@@ -193,6 +213,7 @@ footer a{margin-right:20px;display:inline-block;padding:8px 0}
   .respaldo{top:auto;bottom:0;right:50%;transform:translateX(50%);width:78vw}
   .palabra .ancho,.reto .ancho,.preguntas .ancho,.contacto .ancho,.edad .ancho{grid-template-columns:minmax(0,1fr);gap:36px}
   .palabra .ancho{border-radius:50% 50% 0 0/50px 50px 0 0;padding-block:90px}
+  .salones-cabeza{padding-bottom:30px}.miradas{width:100%}.miradas button{flex:1;padding:0 8px}.comparar{height:62vh;height:62svh}.frases p,.frases p+p{padding:26px 18px 36px 24px;min-height:210px}.frases p+p{padding-left:18px}
   .reto-texto{display:contents}.reto .ancho{gap:0}.reto h2{order:-3}#mision{order:-2}.tablero{order:-1;margin-bottom:28px}.portada .claro{display:none}
   .preguntas h2{position:static}
   .numero{width:auto}.edad-texto{min-height:210px}

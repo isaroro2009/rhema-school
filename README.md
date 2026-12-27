@@ -7,7 +7,8 @@ Rediseño de la página del colegio virtual Rhema E-School. **Es una propuesta, 
 - `estilos.css`: colores y diseño
 - `app.js`: reto de programación, horarios por país, edades, videos, precios y mensaje de WhatsApp
 - `planeta.js`: el planeta 3D (hecho con three.js, incluido en `lib/`)
-- `planeta.webp`: imagen de respaldo para equipos sin 3D
+- `salon.js`: los dos salones 3D que se comparan arrastrando la línea
+- `planeta.webp` y `salon.webp`: imágenes de respaldo para equipos sin 3D
 
 Para verla en tu computador, abre una terminal en esta carpeta, escribe `python3 -m http.server` y entra a http://localhost:8000. Si abres `index.html` con doble clic, el 3D no carga.
 
